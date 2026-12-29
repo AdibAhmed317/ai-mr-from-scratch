@@ -9,9 +9,9 @@ resolution-markers = [
 ]
 
 [[package]]
-name = "ai-ml-fron-scratch"
+name = "ai-ml-from-scratch"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "google-genai" },
     { name = "python-dotenv" },

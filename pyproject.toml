@@ -1,5 +1,5 @@
 [project]
-name = "ai-ml-fron-scratch"
+name = "ai-ml-from-scratch"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -11,10 +11,3 @@ dependencies = [
     "google-genai>=3.12.0",
     "python-dotenv>=1.2.5",
 ]
-
-[project.scripts]
-ai-ml-fron-scratch = "ai_ml_fron_scratch:main"
-
-[build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
