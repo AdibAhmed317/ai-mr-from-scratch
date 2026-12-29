@@ -1,6 +1,6 @@
 from pathlib import Path
 from dotenv import load_dotenv
-from google.genai import Client
+from google.genai import Client, errors
 import chromadb
 
 load_dotenv()
